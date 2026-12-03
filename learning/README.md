@@ -4,6 +4,9 @@ A thermal state assigns probabilities to energy levels. If the energy splitting
 is unknown, a machine must obtain the right probabilities through its interaction
 with the system. This project asks what changes when every run must finish by
 the same time, compared with allowing occasional longer runs.
+If the energy eigenvectors are unknown as well, the Bell experiment in
+the [bridge](NIELSEN_CHUANG_BRIDGE.md#transfer-an-unknown-field-direction)
+shows how the dynamics can supply them directly to the output state.
 
 The single educational anchor is **Michael A. Nielsen and Isaac L. Chuang,
 *Quantum Computation and Quantum Information*, 10th Anniversary Edition
@@ -31,6 +34,7 @@ conceptually and return to a specialist proof when needed.
 | Why can controls and measurements not remove the deadline cost? | [Analytic responses](../science/analytic_response.md) and [deadline bound](../science/deadline_bound.md) |
 | How is the upper bound physically realized? | [Ramsey coins](../science/thermal_coin.md) and [finite controls](../science/finite_controls.md) |
 | How can exact output have finite mean time? | [Stopping times](../science/stopping_time.md) |
+| Which guarantee survives an unknown energy basis? | [Unknown-direction preparation](../science/unknown_axis.md) |
 | Which distinctions matter when interpreting the result? | [Interpretation](../science/interpretation.md) |
 
 The textbook supplies the quantum foundations. The bridge and canonical proofs

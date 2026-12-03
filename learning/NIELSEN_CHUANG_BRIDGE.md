@@ -4,6 +4,10 @@ Suppose a device receives a qubit whose energy splitting is unknown. Its energy 
 
 This project distinguishes two finishing requirements. A common deterministic deadline has an optimal logarithmic cost in inverse error. Exact output is possible with a random stopping time and finite worst-case mean interrogation time in the stated ideal-instrument model. Rare late runs make those conclusions compatible. The [30-milestone map](MILESTONES.md) organizes the complete understanding route; this bridge supplies the connections from the selected textbook to the [canonical scientific account](../science/README.md).
 
+A second question is whether the machine can output the thermal state when
+the energy eigenvectors are unknown. Its construction uses a
+[Bell probe](#transfer-an-unknown-field-direction).
+
 ## The selected educational anchor
 
 The single educational anchor is **Michael A. Nielsen and Isaac L. Chuang, _Quantum Computation and Quantum Information_, 10th Anniversary Edition, Cambridge University Press (2010)**, ISBN **9781107002173**, DOI [10.1017/CBO9780511976667](https://doi.org/10.1017/CBO9780511976667). The [Cambridge edition page](https://www.cambridge.org/highereducation/books/quantum-computation-and-quantum-information/01E10196D0A682A6AEFFEA52D53BE9AE) identifies the edition.
@@ -431,4 +435,42 @@ The interval is fixed in **thermal units**: the physical energies are $`\pm y/\b
 
 The conceptual connection is now complete. Quantum mechanics supplies states, measurement probabilities and controlled evolution. Quantum operations make input reset and retained histories precise. A classical analytic coin-simulation theorem supplies the constructive conversion from Ramsey bits to thermal populations. The finite-action analytic response and its Chebyshev coefficients constrain every admissible deadline machine. Truncation then connects an approximation limit at fixed time to the late-run statistics required by exact random stopping.
 
-For a structured route through that story, return to [the 30 milestones](MILESTONES.md). For exact statements, assumptions and proofs, use [the scientific reading route](../science/README.md); for attribution and source boundaries, use [related work](../references/RELATED_WORK.md); for the scope of executable checks, use [verification](../verification/README.md).
+## Transfer an unknown field direction
+
+Use Chapters 2 and 4 for a composite pure state and a known two-qubit
+unitary, Chapter 8 for its reduced state and Chapter 9 for its
+distinguishability from the state of the opposite field. Consider a field
+pointing along the $`X`$ direction with given dimensionless strength
+$`r`$. The unknown evolution on one half of $`|\Phi\rangle`$
+produces amplitudes $`\cos s`$ on $`|\Phi\rangle`$ and
+$`-i\sin s`$ on $`(X\otimes I)|\Phi\rangle`$, with
+$`s=rt/(\beta\hbar)`$. A known phase gate leaves
+$`|\Phi\rangle`$ unchanged and multiplies the orthogonal component by
+$`-i`$. After the gate, tracing the second qubit gives
+
+```math
+\frac12(\cos s\, I-\sin s\,X)^2
+=\frac{I-\sin(2s)X}{2}.
+```
+
+In this example the thermal state has polarization $`\tanh r`$ along
+the negative $`X`$ direction. Choosing the slot time so that
+$`\sin(2s)=\tanh r`$ produces that state. The gate in the derivation
+depends only on the Bell projector, so the same choice works when
+$`X`$ is replaced by any unknown field direction of radius $`r`$.
+The [shell converse](../science/unknown_axis.md#exact-optimum-when-the-radius-is-given)
+uses the distinguishability of opposite Gibbs states to show that this
+interrogation time is shortest.
+
+At unknown radius, choose a single duration for the whole unit ball.
+The Bell measurement on a separate probe gives a radius-dependent coin.
+The factory now chooses whether to return the directional state or
+$`I/2`$. This uses the convex mixtures from Chapter 2 and the same
+finite-prefix logic used for the axial Ramsey coin. The reference
+proof connects the [radial coin](../science/unknown_axis.md#unknown-radius-and-direction)
+to the [common physical deadline](../science/unknown_axis.md#fixed-deadlines-and-finite-controls).
+
+For a structured route through the full argument, return to
+[the 30 milestones](MILESTONES.md). The
+[scientific reading route](../science/README.md) connects the proofs and
+[related work](../references/RELATED_WORK.md) identifies their sources.

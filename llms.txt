@@ -1,8 +1,10 @@
 # Thermalization Deadline Limits
 
-This repository studies Gibbs preparation for one unknown known-axis qubit,
-H_y = (y/beta) Z with y in [-1,1]. The central results distinguish a common
-deterministic deadline from exact output at a random stopping time.
+This repository studies Gibbs preparation for a qubit with an unknown
+Hamiltonian. The axial family H_y = (y/beta) Z supplies a uniform deadline
+converse. Bell probes attain the sharp exact interrogation time on a
+known-radius sphere and extend the deadline and stopping orders to a
+full unit-radius ball of unknown fields.
 
 ## Authoritative scientific route
 
@@ -20,6 +22,8 @@ deterministic deadline from exact output at a random stopping time.
   input replacement, Duhamel pulse error and elapsed-time accounting.
 - science/stopping_time.md: exact terminal marginals, necessary tail,
   optimal uniform deadline quantiles and worst-case mean.
+- science/unknown_axis.md: Bell phase gate, sharp known-radius shell,
+  separable one-slot polarization limit, radial coin and ball deadlines.
 - science/interpretation.md: operational significance and resource limits.
 - references/RELATED_WORK.md: source-level comparisons and attribution.
 - references/references.bib: primary bibliographic records.

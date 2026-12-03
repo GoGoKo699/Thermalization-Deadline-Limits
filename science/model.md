@@ -13,6 +13,11 @@ when one common finishing deadline must work for an interval of Hamiltonians.
 
 ## Hamiltonian and target
 
+This page specifies the original axial family and converse. The
+[unknown-direction model](unknown_axis.md) uses the same machine and error
+conventions with Hamiltonians in a full Bloch ball or on a known-radius
+sphere.
+
 Let $`S`$ be one qubit, with known Pauli axis $`Z`$. The inverse temperature
 $`\beta\gt0`$ is known, and the unknown parameter $`y`$ lies in $`[-1,1]`$.
 The only unknown microscopic Hamiltonian is

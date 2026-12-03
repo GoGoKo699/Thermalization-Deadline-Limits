@@ -431,13 +431,13 @@ Distinguish matching asymptotic order from an optimal numerical exponent, and un
 
 **Central question.** What has the deadline comparison established, and where do its conclusions stop?
 
-**Understanding target.** Explain the connected result: a common deadline requires logarithmic accuracy cost, exact ideal random stopping has finite optimal mean, and worst-case late runs are unavoidable. State the fixed thermal interval, known axis, single charged signal and broad control allowances that make those conclusions precise.
+**Understanding target.** Explain why the axial interval and the full field ball have logarithmic accuracy cost at a deterministic deadline and finite optimal mean under exact ideal random stopping. Derive the Bell-probe marginal and match its exact time on a known-radius sphere to the antipodal-field lower bound. For the full field ball, explain how a radial coin converts the Bell polarization to the thermal value without specifying the field direction.
 
 **Dependencies and story role.** [M12](#m12), [M15](#m15), [M19](#m19), [M21](#m21), [M25](#m25)–[M29](#m29). This completes the narrative phase by connecting mechanisms, operational consequences, attribution and scope.
 
-**Conceptual connection.** The result refines a thermal-timescale question through accuracy and finishing requirements. Its imported coin-simulation theorem, analytic proof ingredients and finite checks have distinct roles; it does not supply a general many-body mixing law, fixed-strength optimum or thermodynamic work bound.
+**Conceptual connection.** A field direction can be encoded directly in a quantum output. Unknown radius changes the approximation problem because the admissible family then contains a whole axial interval. A single-slot separable probe loses polarization through the isotropic average; the Bell probe retains the whole directional response.
 
-**Sources.** [Physical interpretation](../science/interpretation.md); [exact theorem statements](../science/model.md); [related work and attribution](../references/RELATED_WORK.md); [verification scope](../verification/README.md). **Anchor:** NC2, NC4, NC8, NC9, connected by the [anchor bridge](NIELSEN_CHUANG_BRIDGE.md).
+**Sources.** [Physical interpretation](../science/interpretation.md), [axial theorem](../science/model.md), [unknown-direction theorem](../science/unknown_axis.md), [related work](../references/RELATED_WORK.md) and [verification](../verification/README.md). **Anchor:** NC2, NC4, NC8, NC9, connected by the [Bell-probe example](NIELSEN_CHUANG_BRIDGE.md#transfer-an-unknown-field-direction).
 
 ## Routes back to the science
 

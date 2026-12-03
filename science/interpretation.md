@@ -21,6 +21,14 @@ The deterministic lower bound also covers ideal instantaneous instruments. The d
 
 ## Why the complex poles matter
 
+The [unknown-direction result](unknown_axis.md) separates lack of knowledge
+of the field strength from lack of knowledge of its direction. On a
+known-radius sphere one exact common interrogation time suffices. The
+full ball includes an interval of axial Hamiltonians, so its uniform
+deadline inherits the logarithmic precision cost. Its attaining circuit
+uses a Bell probe to carry the direction and a separate radial test to
+calibrate the polarization.
+
 A finite exposure budget limits how rapidly an output expectation can grow when the unknown Hamiltonian coefficient is continued into the complex plane. The physical parameter remains real; complex continuation is a proof device.
 
 For dimensionless action $`\mathfrak a`$, the [analytic-response proof](analytic_response.md) gives

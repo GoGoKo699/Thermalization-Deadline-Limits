@@ -156,7 +156,7 @@ f(q)=\frac{\tanh r(q)}{\sin(\pi r(q)/2)},
 Set $`f(1/4)=2/\pi`$. The ratio is even and analytic in $`r`$
 around zero. The square of $`r(q)`$ is analytic at $`q=1/4`$,
 so the combination is analytic there too. On the rest of the closed
-interval the expression is analytic locally. For $`0<r\le1`$,
+interval the expression is analytic locally. For $`0\lt r\le1`$,
 concavity gives $`\sin(\pi r/2)\ge r>\tanh r>0`$. Hence
 $`f`$ takes values strictly between zero and one on the closed interval.
 The [Nacu–Peres theorem](../references/RELATED_WORK.md#nacu-peres-analytic-coin-simulation)

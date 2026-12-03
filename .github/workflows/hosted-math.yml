@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     env:
-      CAPTURE_REVISION: '295de28f6b337b661bd4486d5e494a5388516efc'
+      CAPTURE_REVISION: 'ac9f193c12acd91c5b94a4d13de9899976a38874'
     steps:
       - name: Check out the capture tools and their source history
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262

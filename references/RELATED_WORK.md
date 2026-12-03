@@ -10,7 +10,9 @@ Several ingredients have substantial antecedents. This page identifies the theor
 
 Section II formulates thermalization by an apparatus whose initial information and controls are independent of the unknown Hamiltonian. Its information-geometric comparison gives the scale $`\beta\hbar`$. Section III.3 and Appendix F construct exact saturation for a specified pair of Hamiltonians. The approximate pairwise bound in Appendix E remains finite as the error vanishes.
 
-The present result retains that operational premise and requires one machine to work on an interval. The [analytic-response bound](../science/analytic_response.md) and [Gibbs coefficient calculation](../science/deadline_bound.md) then give a uniform logarithmic precision cost. This does not contradict exact pairwise saturation.
+The axial result retains that operational premise and requires one machine to work on an interval. The [analytic-response bound](../science/analytic_response.md) and [Gibbs coefficient calculation](../science/deadline_bound.md) give a uniform logarithmic precision cost.
+
+On a [known-radius sphere](../science/unknown_axis.md#exact-optimum-when-the-radius-is-given), taking opposite field directions specializes the established pairwise bound to the sharp common interrogation time. The preprint's saturating isometry is chosen for the prescribed pair. Here one fixed Bell phase gate and one fixed probe prepare the Gibbs state for every direction. Appendix D's transverse qubit bound also illustrates the change from purely diagonal perturbations, with a local distinguishability calculation. The unknown-radius result uses a state-preparation construction plus the axial precision converse on a subset of the ball.
 
 **Comparison boundary:** the publisher's article metadata and abstract were verified, but its published Supplementary Information was not retrieved. The detailed comparison above is to the specified complete preprint; it is not a claim that an uninspected supplement lacks a theorem.
 
@@ -20,7 +22,7 @@ The present result retains that operational premise and requires one machine to 
 
 Theorem 2 supplies exact simulation of a real-analytic target bias with an exponentially decaying input-coin count. Proposition 21 makes the tail bound uniform over a closed domain. The finite-word stopping formulation, including Proposition 3, supports truncation to a finite Boolean decision table.
 
-This is the constructive theorem used here. The [Ramsey experiment](../science/thermal_coin.md) supplies the input bias, and a specified analytic transformation produces the Gibbs population. Both exactness and the uniform exponential tail are inherited from Nacu and Peres. The present account derives the physical realization, the finite-control deadline bound and its comparison with the quantum converse; it does not claim a new general Bernoulli-factory theorem.
+This is the constructive theorem used here. In the axial model the [Ramsey experiment](../science/thermal_coin.md) supplies the input bias and the factory produces the Gibbs population. In the [unknown-direction model](../science/unknown_axis.md#unknown-radius-and-direction) a Bell test supplies a radial input bias and the factory sets the probability of retaining a separately prepared oriented state. Exact sampling and uniform exponential tails are inherited from Nacu and Peres. The physical realizations, finite-control deadline bounds and comparisons with the quantum converses follow from the corresponding task models.
 
 ## Analytic ensemble control
 

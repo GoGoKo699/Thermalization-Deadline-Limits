@@ -17,6 +17,13 @@ With ideal instruments and random stopping, exact preparation instead has
 optimal worst-case mean interrogation time $`\Theta(\beta\hbar)`$.
 Necessary rare long runs reconcile these two statements.
 
+These orders also hold for a qubit whose field has unknown direction
+and magnitude in the full unit ball of thermal units. For a given
+positive radius and arbitrary unknown direction, a common exact
+interrogation time is optimal and attainable with ideal instantaneous
+controls. The [unknown-direction result](unknown_axis.md) derives both
+statements using a Bell probe and the radial Bernoulli factory.
+
 ## Reading route
 
 | Question | Authoritative account |
@@ -27,6 +34,7 @@ Necessary rare long runs reconcile these two statements.
 | How can physical interrogations generate the correct thermal probabilities? | [Ramsey coins and Gibbs preparation](thermal_coin.md) |
 | Does the construction survive finite pulses while the unknown Hamiltonian remains on? | [Finite controls](finite_controls.md) |
 | How can exact output have finite mean time, and which late runs are unavoidable? | [Stopping times and quantiles](stopping_time.md) |
+| What changes when the energy eigenvectors are unknown? | [Bell-probe construction and lower bounds](unknown_axis.md) |
 | How does the result change the thermalization-timescale question? | [Physical interpretation](interpretation.md) |
 
 The argument has two complementary parts. On the converse side, a finite

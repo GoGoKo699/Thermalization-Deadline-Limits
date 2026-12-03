@@ -13,6 +13,7 @@ From the repository root, install the pinned numerical dependency and run:
 python -m pip install -r verification/requirements.txt
 python verification/check_identities.py
 python verification/constants_certificate.py
+python verification/check_unknown_axis.py
 ```
 
 The script uses 60 decimal digits and a comparison tolerance of `1e-48`.
@@ -25,6 +26,8 @@ deterministic output with [expected/identities.json](expected/identities.json).
 | Chebyshev coefficients | Numerical integration versus the infinite pole sum, at five odd and four even indices | Checks normalization, parity and the noncancelling pole contributions |
 | Lower-bound constants | Computes the prefactor and exponent from the ellipse parameters; tests the chosen odd degree at five durations | Checks the conservative displayed error bound |
 | Complex response | Nine complex-parameter evaluations of a two-qubit machine with two noncommuting control stages | Checks the analytic adjoint convention and growth estimate in finite examples |
+| Unknown-direction preparation | Bell-state matrix evolution and partial trace versus the Gibbs matrix exponential, antipodal fidelity and the radial coin | Checks the shell time, the phase-gate sign and the unconditional radial mixture |
+| Separable one-slot comparison | Six signed input states and rotated outputs versus the isotropic Bloch formula | Checks the attaining polarization coefficient |
 
 The output gives `A = 0.0075370147177976880864` and
 `B = 11.957972650959502896`, supporting the deliberately looser displayed

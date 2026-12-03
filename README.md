@@ -2,7 +2,40 @@
 
 **How much extra time does accurate thermalization require when every run must finish by the same deadline?** For one qubit with an unknown energy splitting, this project establishes a sharp distinction between a deterministic deadline and a random stopping time.
 
-The temperature and the Hamiltonian's axis are known. Its coefficient is unknown:
+The temperature is known. The guarantees depend on which features of the
+Hamiltonian are supplied to the controller.
+
+| Hamiltonian promise | Thermalization result |
+|---|---|
+| Known field strength, arbitrary unknown direction | One Bell probe attains the exact optimal common time with ideal instantaneous controls. |
+| Unknown direction and strength throughout the unit ball in thermal units | A deterministic deadline has logarithmic accuracy cost. Exact random stopping has finite optimal worst-case mean. |
+| Known axis, unknown coefficient on a thermal interval | The same deadline and stopping orders hold, with an explicit error lower bound. |
+
+## Unknown direction
+
+For a qubit with dimensionless field radius $`r>0`$, the optimal common
+time when that radius is known is
+
+```math
+T_*(r)=\frac{\beta\hbar}{2r}\arcsin(\tanh r).
+```
+
+A Bell probe and one known phase gate turn one forward exposure into
+polarization along the unknown Gibbs direction. An antipodal-field
+comparison gives the matching time lower bound. In the single
+uninterrupted exposure model, separable probes reach at most two-thirds of
+the Bell polarization at a given duration.
+
+When both the radius and direction are unknown and $`r\le1`$, a separate
+Bell experiment provides a radial coin. An analytic Bernoulli factory
+uses it to retain the polarized state with exactly the probability needed
+for Gibbs preparation. Truncating the factory gives a fixed deadline that
+includes every finite-duration control pulse. See the
+[unknown-direction proof](science/unknown_axis.md).
+
+## Known axis and unknown coefficient
+
+The original axial family is
 
 ```math
 H_y=\frac{y}{\beta}Z,\qquad -1\le y\le1,
@@ -38,6 +71,7 @@ Start with the [operational model and exact claims](science/model.md), then foll
 | How unknown dynamics produce exactly the needed thermal statistics | [Ramsey coins and Gibbs preparation](science/thermal_coin.md) |
 | Why finite control pulses preserve the upper bound | [Finite controls and elapsed time](science/finite_controls.md) |
 | How exactness coexists with finite mean time and unavoidable late runs | [Stopping times and deadline quantiles](science/stopping_time.md) |
+| How one circuit handles unknown eigenvectors and field strength | [Unknown-direction preparation](science/unknown_axis.md) |
 | What the result says about thermalization and what it leaves open | [Physical interpretation](science/interpretation.md) |
 | Which ingredients are inherited and which operational conclusion is established here | [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib) |
 
@@ -64,6 +98,7 @@ From the repository root:
 python3 -m pip install -r verification/requirements.txt
 python3 verification/check_identities.py
 python3 verification/constants_certificate.py
+python3 verification/check_unknown_axis.py
 ```
 
 The [verification account](verification/README.md) explains the distinction between the exact rational certificate, high-precision identity checks and the general written proofs. The finite checks do not implement or benchmark a complete Bernoulli factory.
